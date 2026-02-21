@@ -1,0 +1,244 @@
+p{
+    font-family: roboto , arial;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+.thumb{
+    width: 100%;
+    
+}
+.thumb-div{
+    margin-bottom: 12px;
+    position: relative;
+}
+.vid-time{
+    background-color: black;
+    color: white;
+    position: absolute;
+    bottom: 8px;
+    right: 5px;
+    font-family: roboto , arial;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 4px;
+    border-style: none;
+    border-radius: 2px;
+
+}
+input{
+    height: 30px;
+    display: block;
+}
+.channel-pfp{
+    display: inline-block;
+    width: 40px;
+    vertical-align: top;
+}
+.pfp{
+    width: 100%;
+    border-radius: 50%;
+    
+}
+.vid-info{
+    display: inline-block;
+    width: 200px;
+    
+}
+.vid-title{
+    margin-top: 0px;
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 20px;
+    margin-bottom: 15px;
+
+}
+.vid-author{
+    font-size: 12px;
+    color: rgb(96, 96, 96);
+}
+.vid-stats{
+    font-size: 12px;
+    color: rgb(96, 96, 96);
+}
+
+
+.vid-info-grid{
+    display: grid;
+    grid-template-columns: 50px 1fr;
+
+}
+.grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 16px;
+    row-gap: 40px;
+}
+body{
+    margin: 0px;
+    padding-top: 80px;
+    padding-left: 96px;
+    padding-right: 24px;
+    height: 1000px;
+    background-color: rgb(245, 245, 245);
+}
+.header{
+    height: 55px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    z-index: 200;
+    background-color: white;
+    border-bottom-width: 1px;
+    border-style: solid;
+    border-color: rgb(221, 214, 214);
+}
+.left-section{
+    display: flex;
+    align-items: center;
+    
+}
+.ham-icon{
+    height: 24px;
+    margin-left: 24px;
+    margin-right: 24px;
+}
+.utube-icon{
+    height: 20px;
+}
+
+.middle-section{
+    
+    flex: 1;
+    margin-right: 70px;
+    margin-right: 35px;
+    max-width: 500px;
+    
+    display: flex;
+    align-items: center;
+
+}
+.search-button{
+    height: 39px;
+    width: 60px;
+    background-color: rgb(241, 240, 240);
+    border: 1px;
+    border-style: solid;
+    border-color: gray;
+    margin-right: 10px;
+    margin-left: -1px;
+}
+.search-icon{
+    height: 25px;
+    margin-top: 4px;
+}
+.search-bar{
+    flex: 1;
+    width: 10px;
+    height: 36px;
+    font-size: 16px;
+    border-radius: 2px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: gray;
+    box-shadow: inset 1px 1px 3px rgba(0, 0, 0, 0.05)}
+.search-bar::placeholder{
+    font-family: roboto, arial;
+    font-size: 16px;
+    padding-left: 10px;
+}
+.voice-icon{
+    height: 40px;
+    width: 40px;
+    border-radius: 20px;
+    border-style: none;
+}
+.voice-icon-pic{
+    height: 24px;
+    margin-top: 4px;
+}
+.right-section{
+    width: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-right: 20px;
+    flex-shrink: none;
+}
+.upload-icon{
+    height: 24px;
+}
+.apps-icon{
+    height: 24px;
+}
+.not-icon{
+    height: 24px;
+}
+.pfp-icon{
+    height: 32px;
+    border-style: none;
+    border-radius: 16px;
+}
+.not-icon-cont{
+    position: relative;
+}
+.not{
+    position: absolute;
+    top: -2px;
+    right: -5px;
+    background-color: rgb(201, 0, 0);
+    font-family: roboto , arial;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    padding-left: 5px;
+    padding-right: 5px;
+    color: white;
+    font-size:11px ;
+    border-radius: 50%;
+}
+.sidebar{
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    top: 55px;
+    background-color: white;
+    width: 72px;
+    z-index: 201
+    
+}
+.sidebar img{
+    height: 24px;
+    margin-bottom: 5px;
+    
+}
+.sb-link{
+    
+    height: 76px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+}
+.sb-link div{
+    font-family: robot, arial;
+    font-size: 10px;
+    font-weight: 500;
+}
+.sb-link:hover{
+    background-color: rgb(227, 226, 226);
+}
+
+@media (max-width: 800px) {
+    .grid{
+        grid-template-columns: 1fr 1fr;
+    }    
+}
+@media (min-width: 1000px) {
+    .grid{
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }    
+}
